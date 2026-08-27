@@ -1,0 +1,57 @@
+body {
+    background-color: #0d1117;
+    color: #c9d1d9;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 24px;
+    width: 280px;
+    text-align: center;
+}
+
+.avatar {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    border: 2px solid #30363d;
+}
+
+h1 {
+    font-size: 1.25rem;
+    margin: 16px 0 4px 0;
+}
+
+.username {
+    color: #8b949e;
+    font-size: 0.9rem;
+    margin: 0 0 12px 0;
+}
+
+.bio {
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.btn {
+    background-color: #238636;
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #2ea043;
+}
